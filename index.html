@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Басты бет | Қарақат Сейтжанова — Портфолио</title>
+  <meta name="description" content="Қарақат Сейтжанова — жеке сайт-портфолио">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Қарақат<span>.</span>Сейтжанова</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Басты бет</a>
+        <a href="about.html">Мен туралы</a>
+        <a href="skills.html">Дағдылар</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="contact.html">Байланыс</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Ашық/қараңғы режим">🌙</button>
+        <button class="burger" id="burger" aria-label="Мәзірді ашу"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main>
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="hero-hello">Сәлеметсіз бе! 👋 Менің есімім</p>
+          <h1 class="hero-name">Қарақат <span class="gradient-text">Сейтжанова</span></h1>
+          <h2 class="hero-role">
+            <span class="typing" data-words='["Студентпін", "Болашақ Мейрамхана ісі және мейманхана бизнесі маманымын", "Narxoz болашақ түлегі"]'></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-desc">
+            Narxoz университетінің «Мейрамхана ісі және қонақүй бизнесі» мамандығының 1-курс студентімін. Қызмет көрсету саласына қызығамын және осы бағытта білімімді жетілдіріп, болашақта білікті маман болуды мақсат етемін.
+          </p>
+          <div class="hero-buttons">
+            <a href="documents/resume.pdf" class="btn btn-primary" download>📄 Түйіндемені жүктеу</a>
+            <a href="contact.html" class="btn btn-outline">Байланысу</a>
+          </div>
+        </div>
+        <div class="hero-photo reveal">
+          <div class="photo-ring">
+            <img src="images/5226457651837871080.jpg" alt="Қарақат Сейтжанова — фотосурет" onerror="this.onerror=null;this.src='images/5226457651837871080.jpg'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick cards -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Сайт бөлімдері</h2>
+        <div class="cards-grid">
+          <a href="about.html" class="card reveal"><div class="card-icon">👤</div><h3>Мен туралы</h3><p>Өмірбаяным, білімім және түйіндемем</p></a>
+          <a href="skills.html" class="card reveal"><div class="card-icon">⚡</div><h3>Дағдылар</h3><p>Кәсіби және техникалық дағдыларым</p></a>
+          <a href="portfolio.html" class="card reveal"><div class="card-icon">💼</div><h3>Портфолио</h3><p>Жобаларым, жетістіктерім, сертификаттарым</p></a>
+          <a href="contact.html" class="card reveal"><div class="card-icon">✉️</div><h3>Байланыс</h3><p>Электрондық пошта және әлеуметтік желілер</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HeyGen avatar section -->
+    <section class="avatar-section reveal" id="avatar">
+      <span class="ai-badge">🤖 ЖИ көмегімен жасалған</span>
+      <h2>Менің цифрлық аватарым</h2>
+      <p>Өзім туралы бейнетаныстырылым (HeyGen платформасында жасалған)</p>
+      <div class="video-wrap">
+        <video controls preload="metadata" playsinline>
+          <source src="videos/avatar.mp4" type="video/mp4">
+          Браузеріңіз бейнені қолдамайды.
+        </video>
+      </div>
+      <p class="ai-note">* Бұл бейнеролик HeyGen жасанды интеллект платформасы арқылы менің фотосуретім негізінде жасалған.</p>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>© <span class="year"></span> Қарақат Сейтжанова. Барлық құқықтар қорғалған.</p>
+      <div class="socials">
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">Telegram</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Жоғары">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

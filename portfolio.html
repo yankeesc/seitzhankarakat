@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио | — Портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Қарақат<span>.</span>Сейтжанова</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Басты бет</a>
+        <a href="about.html">Мен туралы</a>
+        <a href="skills.html">Дағдылар</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="contact.html">Байланыс</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Ашық/қараңғы режим">🌙</button>
+        <button class="burger" id="burger" aria-label="Мәзірді ашу"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="reveal">Менің <span class="gradient-text">портфолиом</span></h1>
+        <p class="reveal">Жобаларым, жетістіктерім және сертификаттарым</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Сүзгі батырмалары (JS) -->
+        <div class="filters reveal">
+          <button class="filter-btn active" data-filter="all">Барлығы</button>
+          <button class="filter-btn" data-filter="project">Жобалар</button>
+          <button class="filter-btn" data-filter="achievement">Жетістіктер</button>
+          <button class="filter-btn" data-filter="certificate">Сертификаттар</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="project-card reveal" data-category="project">
+            <div class="project-img" style="background-image:url('images/project1.svg')"></div>
+            <div class="project-body">
+              <span class="project-type">Жоба</span>
+              <h3>Жеке сайт-портфолио</h3>
+              <p>HTML, CSS, JavaScript көмегімен жасалған 5 беттік жеке сайт. Vercel-де жарияланған.</p>
+              <div class="tags small"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="project">
+            <div class="project-img gradient-2"></div>
+            <div class="project-body">
+              <span class="project-type">Жоба</span>
+              <h3>Спорт</h3>
+              <p>Балалық шағымда балетпен айналысып, өнерім «QAZAQSTAN» ұлттық телеарнасынан көрсетілді.Кейін 5 жыл бойы волейболмен кәсіби деңгейде әуестендім. Мектепішілік жарыстарға белсене қатысып, II және III жүлделі орындарды иелендім.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="achievement">
+            <div class="project-img gradient-3"><span class="big-emoji">🏆</span></div>
+            <div class="project-body">
+              <span class="project-type">Жетістік</span>
+              <h3>Білім</h3>
+              <p>Білім жолындағы табандылығымның нәтижесінде ҰБТ-дан 114 балл жинап,Оқу мен қоғамдық жұмысты қатар алып жүріп, мектептің премьер-министрі қызметін атқардым және мектепті «Қызыл аттестатпен» тәмамдадым.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="certificate">
+            <div class="project-img gradient-4"><span class="big-emoji">📜</span></div>
+            <div class="project-body">
+              <span class="project-type">Сертификат</span>
+              <h3>IELTS</h3>
+              <p>6.5 OVERALL B2 (Upper-Intermediate)</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>© <span class="year"></span> Қарақат Сейтжанова. Барлық құқықтар қорғалған.</p>
+      <div class="socials">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Жоғары">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

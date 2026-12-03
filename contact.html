@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Байланыс | Қарақат Сейтжанова — Портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Қарақат<span>.</span>Сейтжанова</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Басты бет</a>
+        <a href="about.html">Мен туралы</a>
+        <a href="skills.html">Дағдылар</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="contact.html">Байланыс</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Ашық/қараңғы режим">🌙</button>
+        <button class="burger" id="burger" aria-label="Мәзірді ашу"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="reveal">Менімен <span class="gradient-text">байланыс</span></h1>
+        <p class="reveal">Сұрақтарыңыз немесе ұсыныстарыңыз болса, жазыңыз!</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item"><span class="card-icon">✉️</span><div><h3>Электрондық пошта</h3><a href="mailto:example@gmail.com">dorry1106@mail.com</a></div></div>
+          <div class="contact-item"><span class="card-icon">💬</span><div><h3>Telegram</h3><a href="https://t.me/" target="_blank" rel="noopener">@nurzhhkk</a></div></div>
+          <div class="contact-item"><span class="card-icon">🐙</span><div><h3>GitHub</h3><a href="https://github.com/" target="_blank" rel="noopener">github.com/yankeesc</a></div></div>
+          <div class="contact-item"><span class="card-icon">📸</span><div><h3>Instagram</h3><a href="https://instagram.com/" target="_blank" rel="noopener">@bynurzhanovna_</a></div></div>
+        </div>
+
+        <!-- Демонстрациялық форма: деректер серверге жіберілмейді -->
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Атыңыз</label>
+            <input type="text" id="name" placeholder="Атыңызды енгізіңіз">
+            <small class="error"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">Электрондық пошта</label>
+            <input type="email" id="email" placeholder="example@mail.com">
+            <small class="error"></small>
+          </div>
+          <div class="form-group">
+            <label for="message">Хабарлама</label>
+            <textarea id="message" rows="5" placeholder="Хабарламаңызды жазыңыз..."></textarea>
+            <small class="error"></small>
+          </div>
+          <button type="submit" class="btn btn-primary full">Жіберу</button>
+          <p class="form-success" id="formSuccess">✅ Рахмет! Хабарламаңыз қабылданды.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>© <span class="year"></span> Қарақат Сейтжанова. Барлық құқықтар қорғалған.</p>
+      <div class="socials">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Жоғары">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
